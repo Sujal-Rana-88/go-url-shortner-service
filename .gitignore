@@ -1,0 +1,22 @@
+# Executable binary
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Build output
+/bin/
+/build/
+*.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+*.suo
+*.user
+*.log
+*.zip
+*.exe
+Downloads/
